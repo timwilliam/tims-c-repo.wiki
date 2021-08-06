@@ -1,5 +1,3 @@
-## Installing C Compiler on Windows
-
 Credits goes to [LearningLad](https://youtu.be/0HD0pqVtsmw) who created a video tutorial for this on YouTube.
 
 The written document that I wrote here is for my future reference, contents are based on the video that LearningLad created.
